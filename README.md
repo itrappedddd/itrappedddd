@@ -12,6 +12,8 @@
 
 <p align="center">${\color{#EDBE13}\textsf{𝓁𝒾𝓃𝓀𝓈 𝒷𝑒𝓁𝑜𝓌}}$
 
+[![<img width="3464" height="3464" alt="image" src="https://github.com/user-attachments/assets/fb7ceb74-d595-4f21-8255-8965a85628f6" />
+](https://itrappedsdarkheart.straw.page)
 
 
 
