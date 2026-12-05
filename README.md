@@ -4,13 +4,13 @@
   </a>
 <p align="center"><img width="2296" height="1620" alt="image" src="https://github.com/user-attachments/assets/6730e273-d98d-4762-818f-fc634d5abe0d" />
 
-<p align="center">${\color{#417DBF}\textsf{ . . . ༘࿐  ꒰𓈒      issac  /  itrapped }}$
+<p align="center">${\color{#417DBF}\textsf{ . . . ༘࿐  ꒰𓈒      𝒾𝓈𝓈𝒶𝒸  /  𝒾𝓉𝓇𝒶𝓅𝓅𝑒𝒹 }}$
 
-<p align="center">${\color{#EDBE13}\textsf{ichance lover}}$
+<p align="center">${\color{#EDBE13}\textsf{𝒾𝒸𝒽𝒶𝓃𝒸𝑒 𝓁𝑜𝓋𝑒𝓇}}$
 
 <p align="center">${\color{#417DBF}\textsf{⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔}}$
 
-<p align="center">${\color{#EDBE13}\textsf{links below}}$
+<p align="center">${\color{#EDBE13}\textsf{𝓁𝒾𝓃𝓀𝓈 𝒷𝑒𝓁𝑜𝓌}}$
 
 
 
