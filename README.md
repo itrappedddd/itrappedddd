@@ -12,9 +12,5 @@
 
 <p align="center">${\color{#EDBE13}\textsf{𝓁𝒾𝓃𝓀𝓈 𝒷𝑒𝓁𝑜𝓌}}$
 
-<p align="center">![<img width="200" height="300" alt="image" src="https://github.com/user-attachments/assets/fb7ceb74-d595-4f21-8255-8965a85628f6" />
-](https://itrappedsdarkheart.straw.page)
-
-
-
-     
+<p align="center">[![strawpage](<img width="3464" height="3464" alt="image" src="https://github.com/user-attachments/assets/d17ed5bb-a250-4de8-b70d-25d0f70abe5c" />
+)](https://itrappedsdarkheart.straw.page)
