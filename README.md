@@ -12,4 +12,6 @@
 
 <p align="center">${\color{#EDBE13}\textsf{𝓁𝒾𝓃𝓀𝓈 𝒷𝑒𝓁𝑜𝓌}}$
 
-[![Strawpage with sword](https://raw.githubusercontent.com/your-username/your-repo/main/your-image.png)](https://itrappedsdarkheart.straw.page)
+<p align="center"><a href="https://itrappedsdarkheart.straw.page">
+  <img src="https://plain-wnam-prod-public.komododecks.com/202612/05/Akfo5gIikqezS7KRJR3F/image.png" alt="Strawpage with sword" width="20%" />
+</a>
