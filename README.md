@@ -6,7 +6,7 @@
 
 <p align="center">${\color{#417DBF}\textsf{ . . . ༘࿐  ꒰𓈒      issac  /  itrapped }}$
 
-<p align="center">${\color{#EDBE13}\textsf{#1 ichance lover ^3^}}$
+<p align="center">${\color{#EDBE13}\textsf{ichance lover}}$
 
 <p align="center">${\color{#417DBF}\textsf{ }}$
 
