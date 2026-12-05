@@ -8,7 +8,7 @@
 
 <p align="center">${\color{#EDBE13}\textsf{ichance lover}}$
 
-<p align="center">${\color{#417DBF}\textsf{ }}$
+<p align="center">${\color{#417DBF}\textsf{⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔⏔}}$
 
 <p align="center">${\color{#EDBE13}\textsf{yup}}$
 
