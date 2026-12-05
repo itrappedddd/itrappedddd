@@ -12,4 +12,9 @@
 
 <p align="center">${\color{#EDBE13}\textsf{yup}}$
 
+[![<img width="3464" height="5000" alt="image" src="https://github.com/user-attachments/assets/23620dfd-a70a-408c-bbda-d7697737c5b6" />
+](https://example.com)]([https://destination-website.com](https://itrappedsdarkheart.straw.page))
+
+
+
      
