@@ -15,3 +15,6 @@
 <p align="center"><a href="https://itrappedsdarkheart.straw.page">
   <img src="https://plain-wnam-prod-public.komododecks.com/202612/05/Akfo5gIikqezS7KRJR3F/image.png" alt="Strawpage with sword" width="20%" />
 </a>
+<a href="https://itrappeddd.atabook.org/?page=1">
+  <img src="https://plain-wnam-prod-public.komododecks.com/202612/05/kh4wDR4AuOxgiEaMYuOI/image.png" alt="Atabook with sword" width="20%" />
+</a>
