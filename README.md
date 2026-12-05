@@ -12,5 +12,4 @@
 
 <p align="center">${\color{#EDBE13}\textsf{𝓁𝒾𝓃𝓀𝓈 𝒷𝑒𝓁𝑜𝓌}}$
 
-<p align="center">[![strawpage](<img width="3464" height="3464" alt="image" src="https://github.com/user-attachments/assets/d17ed5bb-a250-4de8-b70d-25d0f70abe5c" />
-)](https://itrappedsdarkheart.straw.page)
+[![Strawpage with sword](https://kommodo.ai/i/Akfo5gIikqezS7KRJR3F)](https://itrappedsdarkheart.straw.page)
